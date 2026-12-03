@@ -1,0 +1,61 @@
+GHI CHÚ BÀN GIAO LAB 19 — 03/12/2026 (giờ Việt Nam)
+
+ĐÃ THỰC HIỆN BẰNG AGENT
+- Triển khai TODO1–7 trong lab/src/template.py: M1–M5 và stretch S1.
+- Tạo .venv với Python 3.12.6; cài đúng pytest 8.4.2 và numpy 2.0.2.
+- Kiểm tra thực tế: FROZEN 17/17; core 8 passed; edge/FROZEN 20 passed;
+  stretch 2 passed; content scope 5 passed. Mọi tiến trình kiểm tra exit code 0.
+- Chạy smoke thành công, lưu output thực từ tiến trình, không sửa số liệu.
+- Sao chép nguyên trạng run_manifest.json do M1 tạo vào lab/results.
+- Kiểm chứng bổ sung: dedup nội dung trong cùng batch, chạy lặp không embed lại,
+  đổi model tạo vector mới, đổi dimension giữ vector cũ, không sửa input,
+  độ dài vector đúng dimension, input rỗng giữ dữ liệu cũ, warehouse_dir=None.
+- Giữ nguyên engine, test, raw-data, cấu hình và manifest FROZEN.
+
+BẰNG CHỨNG CÓ THỂ ĐỐI CHIẾU
+- lab/results/pytest-core.txt: 8 core passed, 2 stretch deselected.
+- lab/results/pytest-edge.txt: 20 passed.
+- lab/results/pytest-stretch.txt: 2 stretch passed, 8 core deselected.
+- lab/results/pytest-content.txt: 5 passed.
+- lab/results/frozen.txt và lab/results/smoke.txt.
+- lab/results/run_manifest.json: ghim snapshot 1001 và cấu hình lượt chạy M1.
+- lab/results/verification.json: kết quả thực tế từng milestone, kiểm tra bổ sung,
+  môi trường và SHA-256 của template.py đã kiểm chứng.
+- warehouse/verification chứa warehouse quan sát cục bộ, bị gitignore;
+  .venv cũng không được commit. Đường dẫn warehouse trong verification.json
+  thuộc máy chạy này, không phải đường dẫn khả dụng trên máy khác.
+
+VIỆC BẠN CẦN TỰ LÀM TRƯỚC KHI NỘP
+1. Đọc, chạy lại và hiểu code để tự giải thích được từng milestone.
+   Kết quả test không bảo đảm điểm chính thức: TA còn kiểm code, báo cáo và vấn đáp.
+2. Tự đổi tên và hoàn thiện report/individual/MSSV_HoTen.md.
+   Tên dự kiến từ repo: 2A202603809_ChuQuangLinh.md; tự xác nhận MSSV/họ tên.
+   Điền lớp, URL repo, commit được nộp và các mục 1–7 bằng lời của bạn.
+   Dẫn log và quan sát thực tế, nêu khó khăn thực tế, quyết định kỹ thuật,
+   giới hạn mô phỏng và tài liệu tham khảo. Agent chưa viết nội dung báo cáo.
+3. Khai báo chính xác mức hỗ trợ AI: agent đã lập kế hoạch, triển khai các TODO,
+   chạy kiểm thử và lưu bằng chứng. Không mô tả code là hoàn toàn tự viết.
+   Quy định bài ở docs/RULES.md cho dùng AI hỏi/gợi ý code, yêu cầu tự kiểm chứng
+   và không dùng AI viết thay báo cáo; bạn chịu trách nhiệm đáp ứng quy định lớp.
+4. Chuẩn bị vấn đáp: vì sao time travel không rollback; catalog chặn stale writer;
+   delete khác expire và cleanup; khóa vector gồm hash/model/dimension;
+   bucket có thể va chạm nên vẫn cần lọc row; JSON sidecar không phải Puffin chuẩn,
+   embedder bằng hash không phải model Qwen hay embedding ngữ nghĩa.
+5. Sau khi thêm báo cáo, chạy lại kiểm tra nếu đã thay code, commit và push bản cuối.
+   Lấy commit thực bằng git rev-parse HEAD; không ghi SHA giả hoặc SHA dự kiến.
+6. Tự nộp link repo trên LMS bằng tài khoản cá nhân và kiểm tra xác nhận đã nộp.
+   Deadline mặc định: 23:59 ngày 03/12/2026 GMT+7; thông báo coach/LMS được ưu tiên.
+
+LỆNH TỰ KIỂM TỪ ROOT (KHÔNG CẦN ACTIVATE)
+.\.venv\Scripts\python.exe lab/tools/check_frozen.py
+.\.venv\Scripts\python.exe lab/src/template.py
+.\.venv\Scripts\python.exe lab/tools/test_lab.py lab/tests/autograder -q -m "not stretch"
+.\.venv\Scripts\python.exe lab/tools/test_lab.py lab/tests/test_edge_cases.py lab/tests/test_frozen.py -q
+.\.venv\Scripts\python.exe lab/tools/test_lab.py lab/tests/autograder -q -m stretch
+
+LƯU Ý MÔI TRƯỜNG
+Trong sandbox Windows, Python tempfile gặp PermissionError kể cả khi đặt TEMP
+trong workspace. Agent đã chạy cài đặt và các kiểm thử cần tempfile bằng quyền
+ngoài sandbox đã được hệ thống phê duyệt; không sửa engine/test để né lỗi.
+Log cuối được ghi từ stdout/stderr trực tiếp của lượt chạy thật để tránh
+Tee-Object của Windows PowerShell lưu UTF-16 gây khó đọc diff trên GitHub.

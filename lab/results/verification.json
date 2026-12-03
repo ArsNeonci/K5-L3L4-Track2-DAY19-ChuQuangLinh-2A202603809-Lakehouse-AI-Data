@@ -1,0 +1,78 @@
+{
+  "m1": {
+    "manifest_path": "C:\\Workspace C\\Vin lab\\K5-L3L4-Track2-DAY19-ChuQuangLinh-2A202603809-Lakehouse-AI-Data\\warehouse\\verification\\run-fhrgl050\\m1\\run_manifest.json",
+    "snap_v1": 1001,
+    "snap_v2": 1002,
+    "current_snapshot_after_time_travel": 1002,
+    "historical_cod_text": "Chinh sach thu ho COD LogiX-VN v1: Phi dich vu COD ap dung la 1.5% gia tri don hang tai 12 buu cuc Ha Noi.",
+    "latest_cod_text": "Chinh sach thu ho COD LogiX-VN v2: Phi dich vu COD cap nhat thanh 2.0% gia tri don hang ap dung tu thang 12/2026.",
+    "historical_chunk_hashes": [
+      "0c8eea1358c75859fd3efc413ee49792aad61cdb5652b7dcb06d99ea52552631",
+      "39e80c9e665ebc5a3f708ae8c8bcbee8eb3ce12545dfde21bb817fc35cf89aa5",
+      "ed5efaf1487eb859b74d494b3ef1893f32c45b9b80fff31a847dc244b7b8c03b",
+      "5ade2e4cc3bd2e060a5a108caf6b162eabc4126bf3b0cb588b10019f156cc736",
+      "61fa64af02c04682919bd5573865734177b0562ad641d8958c787dbec98f3b15",
+      "683682be36bb93761b4f6a8503acf921fbd1d068d7bc1351727d71817650ba83",
+      "9386a5629507675a3f169f6346fa2fda04d3f4d7109914cdc39ba3f6568db079",
+      "bf0161f87679d0cc1750bc18665e3381f4fe16ef31fd785048e30362209bf720"
+    ],
+    "read_did_not_rollback": true
+  },
+  "m2": {
+    "direct_read_count": 8,
+    "direct_write_blocked": true,
+    "catalog_count_after_write": 9,
+    "catalog_snapshot_advanced": true
+  },
+  "m3": {
+    "present_in_latest": false,
+    "present_in_prior_snapshot": true,
+    "physical_file_exists_after_delete": true,
+    "prior_snapshot_readable_after_expire": false,
+    "physical_file_exists_after_expire_before_orphan": true,
+    "physical_file_exists_after_orphan_cleanup": false,
+    "removed_orphan_files": [
+      "data/part-d1049cbef9.jsonl"
+    ]
+  },
+  "m4": {
+    "initial_embed_calls": 8,
+    "incremental_embed_calls": 2,
+    "cutover_dim128_calls": 8,
+    "total_embedding_rows": 18,
+    "has_both_dim64_and_dim128": true
+  },
+  "m5": {
+    "total_files": 4,
+    "files_scanned": 1,
+    "files_pruned": 3,
+    "matched_chunk_ids": [
+      "CHUNK-COD-01A",
+      "CHUNK-COD-01B"
+    ]
+  },
+  "s1": {
+    "format_version_after_upgrade": 3,
+    "v2_snapshot_count": 8,
+    "v3_snapshot_count": 7,
+    "puffin_dv_created": true,
+    "row_ids_present": true
+  },
+  "additional_checks": {
+    "duplicate_content_embedded_once": true,
+    "repeat_run_reuses_vectors_without_calls": true,
+    "model_change_embeds_new_key": true,
+    "dimension_change_preserves_old_vectors": true,
+    "input_chunks_and_existing_rows_unchanged": true,
+    "vector_lengths_match_dimensions": true,
+    "empty_input_preserves_existing_vectors": true,
+    "all_optional_warehouse_defaults_work": true
+  },
+  "environment": {
+    "python": "3.12.6",
+    "os": "Windows",
+    "pytest": "8.4.2",
+    "numpy": "2.0.2"
+  },
+  "template_sha256": "091efe1bb79d8dceb1c66a74370d07405761671dd4d1505ebbbcf59cd30e81e0"
+}
