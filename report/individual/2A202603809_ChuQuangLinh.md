@@ -8,7 +8,7 @@
 - MSSV: 2A202603809
 - Lớp: H202 Track2 L3B K5
 - Repo bài nộp: https://github.com/ArsNeonci/K5-L3L4-Track2-DAY19-ChuQuangLinh-2A202603809-Lakehouse-AI-Data
-- Commit được nộp:
+- Commit được nộp:86f0d4aeead01baf3cb776f4e6ef15ca3f6ca1d4
 - Python, hệ điều hành và phiên bản dependency thực tế: Windows, Python 3.12.6, pytest 8.4.2, NumPy 2.0.2
 
 ## 2. Tóm tắt cách làm
