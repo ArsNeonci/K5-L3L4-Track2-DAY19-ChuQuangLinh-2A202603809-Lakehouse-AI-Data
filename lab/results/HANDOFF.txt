@@ -1,4 +1,10 @@
+# Nội dung dưới đây do AI thực hiện để tham khảo
 GHI CHÚ BÀN GIAO LAB 19 — 03/12/2026 (giờ Việt Nam)
+
+CẬP NHẬT THEO YÊU CẦU THAM KHẢO
+Đã tạo report/individual/AI_THAM_KHAO_Lab19.md với comment đánh dấu AI ở từng mục,
+giải thích code, kết quả thật, lệnh tái hiện và chỗ người học tự xác nhận.
+Đây là bản tham khảo bổ sung; phần dưới vẫn là checklist cho báo cáo cá nhân cuối.
 
 ĐÃ THỰC HIỆN BẰNG AGENT
 - Triển khai TODO1–7 trong lab/src/template.py: M1–M5 và stretch S1.
@@ -32,7 +38,8 @@ VIỆC BẠN CẦN TỰ LÀM TRƯỚC KHI NỘP
    Tên dự kiến từ repo: 2A202603809_ChuQuangLinh.md; tự xác nhận MSSV/họ tên.
    Điền lớp, URL repo, commit được nộp và các mục 1–7 bằng lời của bạn.
    Dẫn log và quan sát thực tế, nêu khó khăn thực tế, quyết định kỹ thuật,
-   giới hạn mô phỏng và tài liệu tham khảo. Agent chưa viết nội dung báo cáo.
+   giới hạn mô phỏng và tài liệu tham khảo. Agent đã viết bản tham khảo riêng
+   AI_THAM_KHAO_Lab19.md; báo cáo cá nhân cuối vẫn cần người học hoàn thiện.
 3. Khai báo chính xác mức hỗ trợ AI: agent đã lập kế hoạch, triển khai các TODO,
    chạy kiểm thử và lưu bằng chứng. Không mô tả code là hoàn toàn tự viết.
    Quy định bài ở docs/RULES.md cho dùng AI hỏi/gợi ý code, yêu cầu tự kiểm chứng
